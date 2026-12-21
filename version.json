@@ -1,17 +1,17 @@
 {
-  "version": "2.3.17",
-  "build": 22,
-  "releasedAt": "2026-12-14",
-  "notes_en": "Who's watching? screen with new pictures and a drawn intro; child mode and hidden categories; faster channel list and last channel on TV; Home with Top 10, TMDB details and prayer times; remote fixes.",
-  "notes_ar": "شاشة «من يشاهد؟» بصور جديدة ومقدمة مرسومة؛ وضع الأطفال وإخفاء التصنيفات؛ قائمة قنوات أسرع والرجوع لآخر قناة على التلفزيون؛ رئيسية فيها أفضل 10 وتفاصيل TMDB ومواقيت الصلاة؛ إصلاحات التنقل بالريموت.",
+  "version": "2.3.18",
+  "build": 23,
+  "releasedAt": "2026-12-21",
+  "notes_en": "Story and ratings in the Home, Movies and Series banners; the right picture and story for each film; slimmer prayer strip; one press previews a channel, two open it full screen; remote fixes.",
+  "notes_ar": "القصة والتقييمات في بانر الرئيسية والأفلام والمسلسلات؛ الصورة والقصة الصحيحة لكل فيلم؛ شريط صلاة أنحف؛ ضغطة تعاين القناة وضغطتان تفتحانها بالشاشة الكاملة؛ إصلاحات الريموت.",
   "android_arm64": {
-    "url": "https://github.com/ahbayo-dotcom/bayo-tv-releases/releases/download/v2.3.17/BayoTV-2.3.17-arm64.apk",
-    "size": 35617759,
-    "sha256": "b5aed0b9362e0a2548d39f5fdf216cda9d2797bb8e844a7624b8dd163ad6777f"
+    "url": "https://github.com/ahbayo-dotcom/bayo-tv-releases/releases/download/v2.3.18/BayoTV-2.3.18-arm64.apk",
+    "size": 35967281,
+    "sha256": "7d94cfc0073812f6bb36929b3b255b45a1902e0de685a8ff00af59de67520330"
   },
   "android_armv7": {
-    "url": "https://github.com/ahbayo-dotcom/bayo-tv-releases/releases/download/v2.3.17/BayoTV-2.3.17-armv7.apk",
-    "size": 32618943,
-    "sha256": "9008e07dcce61a2e4727922f595c2e4ebbed58cdfc2a2c482d38593ff3a90397"
+    "url": "https://github.com/ahbayo-dotcom/bayo-tv-releases/releases/download/v2.3.18/BayoTV-2.3.18-armv7.apk",
+    "size": 32935693,
+    "sha256": "d881d3ea4d00c44a7290232c0c79e75de852fcf21f3a1b633b4cfff26aad210d"
   }
 }
